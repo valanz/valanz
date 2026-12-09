@@ -1,6 +1,6 @@
 ## Hey 👋
 
-Engineering manager with 10+ years in backend engineering.
+Engineering manager with 10+ years of experience in backend engineering.
 
 Previously at Leboncoin, leading the Messaging squad.
 <!--
